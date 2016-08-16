@@ -7,3 +7,4 @@ Items can be:
 - [Weapons](weapons)
 
 Every object can be picked by any character, with it's weight adding up for the total load weight of the character.
+Items, depending of the which, **can be used** and may or may not **vanish** once used.
