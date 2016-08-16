@@ -1,1 +1,1 @@
-For now, just random objects. Nothing of effect.
+For now, just random [objects](Items). Nothing of effect.
