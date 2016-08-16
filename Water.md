@@ -1,1 +1,1 @@
-Despite being a continuos viscous thing, the game deals with finite amounts of water as items containing water. Once consumed, it will vanish.
+Despite being a continuos viscous thing, the game deals with finite amounts of water as [items](Items) containing water. Once consumed, it will vanish.
