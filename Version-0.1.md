@@ -3,7 +3,7 @@ Version 0.1 must provide:
 - Support for [[parties]] of [characters](Characters) with different statistics (no character classes or anything like that)
 - Characters must [[eat]], [[drink]] and [[sleep]]. They have a limitation in [weight](Characters) they carry. In fact, their [[movements]] are dependent on their weight.
 - Characters have a central [health](character) that gets decreased. when 0 or less, they [[die]] for good.
-- They can only carry one [weapon](Weapons).
+- They can only carry one [weapon](Weapons) (range of 1 square meter implied, for now).
 - Only melee attacks.
 - There is no goal or exit for the single maze (of unlocked doors) they're in.
 - no character development for now.
