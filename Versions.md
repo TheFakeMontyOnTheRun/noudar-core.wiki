@@ -5,6 +5,7 @@ Version 0.1 must provide:
 - Characters have a central health that gets decreased. when 0 or less, they die for good.
 - They can only carry one weapon.
 - Only meelee attacks.
+- There is no goal or exit for the single maze (of unlocked doors) they're in.
 
 Estimated time for development: 1 month
 Must be fully tested and compatible with 32bits processors (both ARM and x86) and 64 bits (ARM64 and x64).
