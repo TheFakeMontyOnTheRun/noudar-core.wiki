@@ -1,0 +1,1 @@
+Items have a **name** (latin) and a **weight**(metric) associated with it.
