@@ -9,6 +9,7 @@ Version 0.1 must provide:
 - no character development for now.
 
 Estimated time for development: 1 month
+
 Must be fully tested and compatible with 32bits processors (both ARM and x86) and 64 bits (ARM64 and x64).
 
 Language employed: C++14
