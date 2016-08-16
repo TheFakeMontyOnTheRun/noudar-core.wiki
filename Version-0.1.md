@@ -2,7 +2,6 @@ Version 0.1 must provide:
 - Support for a world composed of [rooms](Rooms) connected by [[hallways]] with multiple [[doors]] (everything being Rectangular Cuboids - https://en.wikipedia.org/wiki/Cuboid#Rectangular_cuboid )
 - Support for [[parties]] of [characters](Characters) with different statistics (no character classes or anything like that)
 - Characters must [[eat]], [[drink]] and [[sleep]]. They have a limitation in [weight](Characters) they carry. 
-~In fact, their [[movements]] are dependent on their weight.~
 - Characters have a central [health](character) that gets decreased. when 0 or less, they [[die]] for good.
 - They can only carry one [weapon](Weapons) (range of 1 square meter implied, for now).
 - Only melee attacks.
@@ -17,3 +16,4 @@ Language employed: C++14
 
 Ideas for the future:
 - the more weight you put up and carry around, the more sleep, eat and drink you need.
+- [[movements]] being dependent on character weight/load.
