@@ -1,0 +1,1 @@
+The act of sleep incapacitates the [character](Characters) in a given number of turns but replenishes it's stamina.
