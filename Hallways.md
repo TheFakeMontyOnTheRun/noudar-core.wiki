@@ -1,0 +1,1 @@
+Hallways must connect from north to south or from east to west. A hallway must necessarily have [[doors]] on both ends, leading to a [room](Rooms) or another hallway. Otherwise, a hallway behaves like a room.
