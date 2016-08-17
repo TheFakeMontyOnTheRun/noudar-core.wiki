@@ -1,0 +1,1 @@
+Constitute the behaviours of a [character](Characters) that might affect another **target** character, their environment (like a [room](Rooms)) and of its [[items]]
