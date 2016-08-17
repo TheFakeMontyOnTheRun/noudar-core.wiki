@@ -1,0 +1,1 @@
+Eating is the action of using a food item to replenish the hunger of a character. Once the food is used, it vanishes.
