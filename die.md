@@ -1,0 +1,1 @@
+When [[characters]] die, they simply drop all their [[items]] on the [[floor]], leave the party and **vanish**.
