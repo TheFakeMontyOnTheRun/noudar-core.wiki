@@ -1,0 +1,1 @@
+Movement is an [action](Actions) that [[characters]] use to walk around [[rooms]], cross [[doors]] and [[hallways]].
