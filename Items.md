@@ -1,7 +1,7 @@
 Items have a **name** (latin) and a **weight**(metric) associated with it.
 
 Items can be:
-- [Treasure](treasure) (useless junk for now)
+- [Treasures](treasures) (useless junk for now)
 - [Food](Foods)
 - [Water](water)
 - [Weapons](weapons)
