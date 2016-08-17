@@ -1,0 +1,1 @@
+The [action](Actions) of consuming a [[water]] item. The object will vanish and the consuming [character](Characters) will have it's thirst quenched in a given percentage. 
