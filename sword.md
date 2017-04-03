@@ -1,0 +1,1 @@
+Just a regular sword with nothing really to it. Has not special attributes.
