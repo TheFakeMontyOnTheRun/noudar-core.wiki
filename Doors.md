@@ -1,1 +1,0 @@
-A door **connects** a two [[rooms]] or a room and a [hallway](Hallways). It must be opened to be transposed. It can be closed.
