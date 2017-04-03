@@ -1,1 +1,1 @@
-When [[characters]] die, they simply drop all their [[items]] on the floor, leave the party and **vanish**.
+When the player dies, it's full game over - the player must start from scratch.
