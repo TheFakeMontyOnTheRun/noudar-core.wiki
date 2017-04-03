@@ -1,1 +1,0 @@
-Eating is the [action](Actions) of using a [food](Foods) item to replenish the hunger of a [character](Characters). Once the food is used, it **vanishes**.
