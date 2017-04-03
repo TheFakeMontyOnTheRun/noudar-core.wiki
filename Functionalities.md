@@ -1,1 +1,0 @@
-Functionalities provided in Warriors of Iberia depend on which of the [[versions]] is being used.
