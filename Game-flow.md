@@ -1,4 +1,4 @@
-The game experience is composed of a 3-stages arc, split into 6 levels. 
+The game experience is composed of a 3-stages arc, split into 6 levels, with each end of arch having the player visiting back the "hub level" (besides the other 2 levels in the arc, making it 9 levels). 
 It would be interesting for the player to pass by and experience some parts of the previous game. 
 
 The first act: The hero, a traveler, see beautiful woman being killed and demons running with another young girl. Using the sword for a good chunk of the first two levels, the hero must find the crossbow, as described on the vitrals of a cathedral.
