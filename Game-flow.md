@@ -3,6 +3,8 @@ It would be interesting for the player to pass by and experience some parts of t
 
 The first act: The hero, a traveler, see beautiful woman being killed, and as he tries to prevent it, demons run with another young girl. Using the sword for a good chunk of the first two levels, the hero must find the crossbow, as described on the vitrals of a cathedral.
 
-second act: Realizing the power of the crossbow, the hero will confront the demon cocoon and be hurt, feeling almost possessed. This happens deep into the dungeons; The player passes by some prison cells and pagan altars. A motif repeats throughout - a shield scribbled in many cells and altars. The devil-woman has different reactions to the sword and crossbow. Using the shield will mean the crossbow will be completely depleted.
+second act: Realizing the power of the crossbow, the hero will confront the demon cocoon and be hurt, feeling almost possessed. This happens deep into the dungeons; The player passes by some prison cells and pagan altars. A motif repeats throughout - a shield scribbled in many cells and altars. The devil-woman has different reactions to the sword and crossbow. Eventually the crossbow will be completely depleted - the player must manage to survive the battle long enough for the devil to get tired and simply go away.
 
 third act: the player must retrieve the shield, as also described in the vitral (previously covered in curtains that the player had to set loose because ???). Upon wielding it, any demon attack will be absorbed and weaken the crossbow.The cocoon finally hatches and a woman just like the one from the first act appears. During the final duel, the player must enter the cathedral, so it's shield will absorb good energy and make the crossbow stronger. The hero will finally be able to defeat the devil-woman.
+
+Should I reverse the order of the itens in act 2 and 3?
