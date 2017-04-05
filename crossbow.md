@@ -1,0 +1,1 @@
+Magic crossbow that takes the mystical energy from the player and project into energy arrows. It's the only thing capable of defeating the devil [[woman]].
