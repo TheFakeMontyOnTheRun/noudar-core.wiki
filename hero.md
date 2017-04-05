@@ -1,0 +1,1 @@
+Not much to be said. He's a veteran warrior and a traveler.
