@@ -1,5 +1,3 @@
-Items have a **name** (latin) and a **weight**(metric) associated with it.
-
 Items can be:
 - [Treasures](treasures) (useless junk for now)
 - [Weapons](weapons)
