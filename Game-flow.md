@@ -1,7 +1,7 @@
-The game experience is composed of a 3-stages arc, split into 6 levels, with each end of arch having the player visiting back the "[[hub]] level" (besides the other 2 levels in the arc, making it 9 levels). 
+The game experience is composed of a 3-stages arc, split into 6 levels, with each end of arch having the player visiting back the "[[hub]] level" (besides the other 2 levels in the arc, making it 10 levels, considering that the player actually starts at the hub level). 
 It would be interesting for the player to pass by and experience some parts of the previous game. 
 
-The first act: The [[hero]], a traveler, see beautiful [[woman]] being killed, and as he tries to prevent it, demons run with another young [[girl]]. Using the [[sword]] for a good chunk of the first two levels, the hero must find the [[crossbow]], as described on the [[vitrals]] of a [[cathedral]].
+The first act: The [[hero]], a traveler, see beautiful [[woman]] being killed, and as he tries to prevent it (and fail), demons run with another young [[girl]]. Using the [[sword]] for a good chunk of the first two levels, the hero must find the [[crossbow]], as described on the [[vitrals]] of a [[cathedral]].
 
 This part takes the player thru the [[monastery]] and ends at the [[catacomb]], with a secret [[passage]] that leads back to the church's [[altar]].
 
@@ -13,5 +13,4 @@ third act: the player must retrieve the shield, as also described in the vitral 
 
 The third act returns to the catacombs and finally allow the player to go thru a sealed passage and finally thru a [[mausoleum]] that leads right into the entrance of the cemetery and into the vicinity of the cathedral.
 
-Should I reverse the order of the items in act 2 and 3?
 Note: the shield is the same from alchemist knight, from the first game.
