@@ -5,12 +5,16 @@ The first act: The [[hero]], a traveler, see beautiful [[woman]] being killed, a
 
 This part takes the player thru the [[monastery]] and ends at the [[catacomb]], with a secret [[passage]] that leads back to the church's [[altar]].
 
+The monastery was overrun with demons and the player must go rescue the monks that guard the crossbow in a vault. Too bad they're all dead.
+
 second act: Realizing the power of the crossbow, the hero will confront the demon [[cocoon]] and be hurt, feeling almost possessed. This happens deep into the dungeons; The player passes by some [[prison]] cells and pagan altars. A motif repeats throughout - a [[shield]] scribbled in many cells and altars. The devil-woman has different reactions to the sword and crossbow. Eventually the crossbow will be completely depleted - the player must manage to survive the battle long enough for the devil to get tired and simply go away.
 
 This act takes place in a [[cemetery]] and then into a underground prison.
 
-third act: the player must retrieve the shield, as also described in the vitral (previously covered in curtains that the player had to set loose because ???). Upon wielding it, any demon attack will be absorbed and weaken the crossbow.The cocoon finally hatches and a woman just like the one from the first act appears. During the final duel, the player must enter the cathedral, so it's shield will absorb good energy and make the crossbow stronger. The hero will finally be able to defeat the devil-woman.
+third act: the player must retrieve the shield, as also described in the vitral (previously covered in curtains that the player had to set loose in order to have access to the sealed room's lock ). Upon wielding it, any demon attack will be absorbed and weaken the crossbow.The cocoon finally hatches and a woman just like the one from the first act appears. During the final duel, the player must enter the cathedral, so it's shield will absorb good energy and make the crossbow stronger. The hero will finally be able to defeat the devil-woman.
 
 The third act returns to the catacombs and finally allow the player to go thru a sealed passage and finally thru a [[mausoleum]] that leads right into the entrance of the cemetery and into the vicinity of the cathedral.
+
+The shield is on top of the tomb from the old village protector, a noble knight that held back the demons until the end of his life.
 
 Note: the shield is the same from alchemist knight, from the first game.
