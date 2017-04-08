@@ -2,7 +2,7 @@
 The game experience is composed of a 3-stages arc, split into 6 levels, with each end of arch having the player visiting back the "[[hub]] level" (besides the other 2 levels in the arc, making it 10 levels, considering that the player actually starts at the hub level). 
 It would be interesting for the player to pass by and experience some parts of the previous game. 
 
-#Prolgue
+# Prolgue
 The [[hero]], a traveler, see beautiful [[woman]] being killed, and as he tries to prevent it (and fail), demons run with another young [[girl]].
 
 # First act
