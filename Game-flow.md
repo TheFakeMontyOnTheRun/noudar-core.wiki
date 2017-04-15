@@ -19,9 +19,9 @@ This act takes place in a [[cemetery]] and then into a underground prison.
 
 Realizing the power of the crossbow, the hero will confront the demon [[cocoon]] and be hurt, feeling almost possessed himself. This happens deep into the dungeons; The player passes by some [[prison]] cells and pagan altars. A motif repeats throughout - a [[shield]] scribbled in many cells and altars. The devil-woman has different reactions to the sword and crossbow. Eventually the crossbow will be completely depleted - the player must manage to survive the battle long enough for the devil to get tired and simply go away.
 
-### 3.1 Level 5 - Monastery
-### 3.2 Level 6 - Catacomb
-### 3.3 Level 7 - Church
+### 3.1 Level 5 - Graveyard
+### 3.2 Level 6 - Underground prison
+### 3.3 Level 7 - Demon nest
 
 ## 4 - Third act
 The third act returns to the catacombs and finally allow the player to go thru a sealed passage and finally thru a [[mausoleum]] that leads right into the entrance of the cemetery and into the vicinity of the church.
@@ -32,6 +32,6 @@ The shield is on top of the tomb from the old village protector, a noble knight 
 
 Note: the shield is the same from alchemist knight, from the first game.
 
-### 4.1 Level 8 - Monastery
+### 4.1 Level 8 - Mausoleum
 ### 4.2 Level 9 - Catacomb
-### 4.3 Level 10 - Church
+### 4.3 Level 10 - Church's doors
